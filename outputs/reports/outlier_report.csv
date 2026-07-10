@@ -1,0 +1,126 @@
+measurement,raw_channel,n_valid,n_stat_outliers,stat_outlier_pct,n_phys_impossible,phys_bounds,flag
+P,"A_Fryer - 1,2",11337,2561,22.59,0,"[-500.0, 60000.0] W",False
+P,A_Dry Scrubber + Air washer,5099,1269,24.887,0,"[-500.0, 60000.0] W",False
+P,A_Electric Kadhai,6949,873,12.563,0,"[-500.0, 60000.0] W",False
+P,"A_Bain Marie - 1, Grill - 1",11337,4137,36.491,0,"[-500.0, 60000.0] W",False
+P,"A_MerryChef, Cassette AC-1",11504,0,0.0,0,"[-500.0, 60000.0] W",False
+P,A_Combi Oven,4969,0,0.0,0,"[-500.0, 60000.0] W",False
+P,A_ODU (Outdoor Unit) + TFA Panel,6950,1943,27.957,0,"[-500.0, 60000.0] W",False
+P,A_Mains,6950,0,0.0,0,"[-500.0, 60000.0] W",False
+P,B_Dry Scrubber + Air washer,4969,472,9.499,0,"[-500.0, 60000.0] W",False
+P,B_Electric Kadhai,6949,1203,17.312,0,"[-500.0, 60000.0] W",False
+P,B_Freezer,11337,5264,46.432,0,"[-500.0, 60000.0] W",False
+P,B_Combi Oven,4969,446,8.976,0,"[-500.0, 60000.0] W",False
+P,B_ODU (Outdoor Unit) + TFA Panel,6950,1927,27.727,0,"[-500.0, 60000.0] W",False
+P,B_Cassette AC-2,11504,1599,13.9,0,"[-500.0, 60000.0] W",False
+P,B_Mains,6950,0,0.0,0,"[-500.0, 60000.0] W",False
+P,C_Dry Scrubber + Air washer,4969,0,0.0,0,"[-500.0, 60000.0] W",False
+P,C_Electric Kadhai,6949,1202,17.297,0,"[-500.0, 60000.0] W",False
+P,C_Bain Marie-2,11337,3905,34.445,0,"[-500.0, 60000.0] W",False
+P,C_Cassette AC - 3,11504,104,0.904,0,"[-500.0, 60000.0] W",False
+P,"C_Ice Machine, Air curtain",11504,4633,40.273,0,"[-500.0, 60000.0] W",False
+P,C_Combi Oven,4969,0,0.0,0,"[-500.0, 60000.0] W",False
+P,"C_Refrigeration 1,2",11504,4488,39.013,0,"[-500.0, 60000.0] W",False
+P,C_ODU (Outdoor Unit) + TFA Panel,6949,2005,28.853,0,"[-500.0, 60000.0] W",False
+P,C_Motor,11337,2103,18.55,0,"[-500.0, 60000.0] W",False
+P,C_Mains,6950,0,0.0,0,"[-500.0, 60000.0] W",False
+S,"A_Fryer - 1,2",11337,2575,22.713,0,"[0.0, 60000.0] VA",False
+S,A_Dry Scrubber + Air washer,5099,1269,24.887,0,"[0.0, 60000.0] VA",False
+S,A_Electric Kadhai,6949,3115,44.827,0,"[0.0, 60000.0] VA",False
+S,"A_Bain Marie - 1, Grill - 1",11337,4137,36.491,0,"[0.0, 60000.0] VA",False
+S,"A_MerryChef, Cassette AC-1",11504,0,0.0,0,"[0.0, 60000.0] VA",False
+S,A_Combi Oven,4969,446,8.976,0,"[0.0, 60000.0] VA",False
+S,A_ODU (Outdoor Unit) + TFA Panel,6950,1942,27.942,0,"[0.0, 60000.0] VA",False
+S,A_Mains,6950,0,0.0,0,"[0.0, 60000.0] VA",False
+S,B_Dry Scrubber + Air washer,4969,0,0.0,0,"[0.0, 60000.0] VA",False
+S,B_Electric Kadhai,6949,3116,44.841,0,"[0.0, 60000.0] VA",False
+S,B_Freezer,11337,5265,46.441,0,"[0.0, 60000.0] VA",False
+S,B_Combi Oven,4969,0,0.0,0,"[0.0, 60000.0] VA",False
+S,B_ODU (Outdoor Unit) + TFA Panel,6950,1927,27.727,0,"[0.0, 60000.0] VA",False
+S,B_Cassette AC-2,11504,1599,13.9,0,"[0.0, 60000.0] VA",False
+S,B_Mains,6950,0,0.0,0,"[0.0, 60000.0] VA",False
+S,C_Dry Scrubber + Air washer,4969,0,0.0,0,"[0.0, 60000.0] VA",False
+S,C_Electric Kadhai,6949,3114,44.812,0,"[0.0, 60000.0] VA",False
+S,C_Bain Marie-2,11337,3905,34.445,0,"[0.0, 60000.0] VA",False
+S,C_Cassette AC - 3,11504,104,0.904,0,"[0.0, 60000.0] VA",False
+S,"C_Ice Machine, Air curtain",11504,4634,40.282,0,"[0.0, 60000.0] VA",False
+S,C_Combi Oven,4969,0,0.0,0,"[0.0, 60000.0] VA",False
+S,"C_Refrigeration 1,2",11504,4488,39.013,0,"[0.0, 60000.0] VA",False
+S,C_ODU (Outdoor Unit) + TFA Panel,6949,2005,28.853,0,"[0.0, 60000.0] VA",False
+S,C_Motor,11337,2103,18.55,0,"[0.0, 60000.0] VA",False
+S,C_Mains,6950,0,0.0,0,"[0.0, 60000.0] VA",False
+Q,"A_Fryer - 1,2",1919,430,22.408,0,"[-60000.0, 60000.0] VAR",False
+Q,A_Dry Scrubber + Air washer,853,211,24.736,0,"[-60000.0, 60000.0] VAR",False
+Q,A_Electric Kadhai,1163,522,44.884,0,"[-60000.0, 60000.0] VAR",False
+Q,"A_Bain Marie - 1, Grill - 1",1919,698,36.373,0,"[-60000.0, 60000.0] VAR",False
+Q,"A_MerryChef, Cassette AC-1",1921,5,0.26,0,"[-60000.0, 60000.0] VAR",False
+Q,A_Combi Oven,829,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,A_ODU (Outdoor Unit) + TFA Panel,1163,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,A_Mains,1163,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,B_Dry Scrubber + Air washer,829,67,8.082,0,"[-60000.0, 60000.0] VAR",False
+Q,B_Electric Kadhai,1163,522,44.884,0,"[-60000.0, 60000.0] VAR",False
+Q,B_Freezer,1919,900,46.899,0,"[-60000.0, 60000.0] VAR",False
+Q,B_Combi Oven,829,75,9.047,0,"[-60000.0, 60000.0] VAR",False
+Q,B_ODU (Outdoor Unit) + TFA Panel,1163,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,B_Cassette AC-2,1921,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,B_Mains,1163,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Dry Scrubber + Air washer,829,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Electric Kadhai,1163,516,44.368,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Bain Marie-2,1919,666,34.706,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Cassette AC - 3,1921,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,"C_Ice Machine, Air curtain",1921,766,39.875,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Combi Oven,829,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,"C_Refrigeration 1,2",1921,759,39.511,0,"[-60000.0, 60000.0] VAR",False
+Q,C_ODU (Outdoor Unit) + TFA Panel,1163,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Motor,1919,355,18.499,0,"[-60000.0, 60000.0] VAR",False
+Q,C_Mains,1163,0,0.0,0,"[-60000.0, 60000.0] VAR",False
+I,"A_Fryer - 1,2",11337,2608,23.004,0,"[0.0, 300.0] A",False
+I,A_Dry Scrubber + Air washer,5099,1270,24.907,0,"[0.0, 300.0] A",False
+I,A_Electric Kadhai,6949,3117,44.855,0,"[0.0, 300.0] A",False
+I,"A_Bain Marie - 1, Grill - 1",11337,0,0.0,0,"[0.0, 300.0] A",False
+I,"A_MerryChef, Cassette AC-1",11504,0,0.0,0,"[0.0, 300.0] A",False
+I,A_Combi Oven,4969,446,8.976,0,"[0.0, 300.0] A",False
+I,A_ODU (Outdoor Unit) + TFA Panel,6950,1948,28.029,0,"[0.0, 300.0] A",False
+I,A_Mains,6950,0,0.0,0,"[0.0, 300.0] A",False
+I,B_Dry Scrubber + Air washer,4969,446,8.976,0,"[0.0, 300.0] A",False
+I,B_Electric Kadhai,6949,3117,44.855,0,"[0.0, 300.0] A",False
+I,B_Freezer,11337,5267,46.458,0,"[0.0, 300.0] A",False
+I,B_Combi Oven,4969,0,0.0,0,"[0.0, 300.0] A",False
+I,B_ODU (Outdoor Unit) + TFA Panel,6950,1914,27.54,0,"[0.0, 300.0] A",False
+I,B_Cassette AC-2,11504,1598,13.891,0,"[0.0, 300.0] A",False
+I,B_Mains,6950,0,0.0,0,"[0.0, 300.0] A",False
+I,C_Dry Scrubber + Air washer,4969,0,0.0,0,"[0.0, 300.0] A",False
+I,C_Electric Kadhai,6949,3117,44.855,0,"[0.0, 300.0] A",False
+I,C_Bain Marie-2,11337,3905,34.445,0,"[0.0, 300.0] A",False
+I,C_Cassette AC - 3,11504,104,0.904,0,"[0.0, 300.0] A",False
+I,"C_Ice Machine, Air curtain",11504,4591,39.908,0,"[0.0, 300.0] A",False
+I,C_Combi Oven,4969,0,0.0,0,"[0.0, 300.0] A",False
+I,"C_Refrigeration 1,2",11504,4488,39.013,0,"[0.0, 300.0] A",False
+I,C_ODU (Outdoor Unit) + TFA Panel,6949,1948,28.033,0,"[0.0, 300.0] A",False
+I,C_Motor,11337,2104,18.559,0,"[0.0, 300.0] A",False
+I,C_Mains,6950,0,0.0,0,"[0.0, 300.0] A",False
+V,"A_Fryer - 1,2",1919,0,0.0,0,"[180.0, 270.0] V",False
+V,A_Dry Scrubber + Air washer,853,0,0.0,0,"[180.0, 270.0] V",False
+V,A_Electric Kadhai,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,"A_Bain Marie - 1, Grill - 1",1919,0,0.0,0,"[180.0, 270.0] V",False
+V,"A_MerryChef, Cassette AC-1",1921,0,0.0,0,"[180.0, 270.0] V",False
+V,A_Combi Oven,829,0,0.0,0,"[180.0, 270.0] V",False
+V,A_ODU (Outdoor Unit) + TFA Panel,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,A_Mains,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,B_Dry Scrubber + Air washer,829,0,0.0,829,"[180.0, 270.0] V",True
+V,B_Electric Kadhai,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,B_Freezer,1919,0,0.0,0,"[180.0, 270.0] V",False
+V,B_Combi Oven,829,0,0.0,829,"[180.0, 270.0] V",True
+V,B_ODU (Outdoor Unit) + TFA Panel,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,B_Cassette AC-2,1921,0,0.0,0,"[180.0, 270.0] V",False
+V,B_Mains,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Dry Scrubber + Air washer,829,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Electric Kadhai,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Bain Marie-2,1919,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Cassette AC - 3,1921,0,0.0,0,"[180.0, 270.0] V",False
+V,"C_Ice Machine, Air curtain",1921,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Combi Oven,829,0,0.0,0,"[180.0, 270.0] V",False
+V,"C_Refrigeration 1,2",1921,0,0.0,0,"[180.0, 270.0] V",False
+V,C_ODU (Outdoor Unit) + TFA Panel,1163,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Motor,1919,0,0.0,0,"[180.0, 270.0] V",False
+V,C_Mains,1163,0,0.0,0,"[180.0, 270.0] V",False

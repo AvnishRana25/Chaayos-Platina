@@ -1,0 +1,26 @@
+store,category,device,raw_channel,is_mixed_channel,missing_pct,negative_pct_P,median_power_factor,verdict,reason
+A,HVAC,Dry Scrubber + Air Washer,A_Dry Scrubber + Air washer,False,55.69,24.79,0.618,INTERMITTENT,55.69% missing
+A,HVAC,ODU + TFA Panel,A_ODU (Outdoor Unit) + TFA Panel,False,39.6,21.91,0.997,INTERMITTENT,39.6% missing
+A,Kitchen,Bain Marie 1 + Grill 1,"A_Bain Marie - 1, Grill - 1",False,1.48,37.51,0.715,HEALTHY,nominal
+A,Kitchen,Combi Oven,A_Combi Oven,False,56.82,0.0,0.708,INTERMITTENT,56.82% missing
+A,Kitchen,Electric Kadhai,A_Electric Kadhai,False,39.61,45.19,0.002,REVERSED_CT,45.19% P<0
+A,Kitchen,"Fryer 1,2","A_Fryer - 1,2",False,1.48,76.74,-0.602,REVERSED_CT,76.74% P<0
+A,Kitchen,MerryChef + Cassette AC-1,"A_MerryChef, Cassette AC-1",True,0.03,0.0,0.993,FLATLINE,stuck 24.0 min
+A,Main Feeder,Mains,A_Mains,False,39.6,0.0,1.0,INTERMITTENT,39.6% missing
+B,HVAC,Cassette AC-2,B_Cassette AC-2,False,0.03,0.0,0.997,HEALTHY,nominal
+B,HVAC,Dry Scrubber + Air Washer,B_Dry Scrubber + Air washer,False,56.82,0.0,0.707,INTERMITTENT,56.82% missing
+B,HVAC,ODU + TFA Panel,B_ODU (Outdoor Unit) + TFA Panel,False,39.6,20.78,0.998,INTERMITTENT,39.6% missing
+B,Kitchen,Combi Oven,B_Combi Oven,False,56.82,0.0,0.707,INTERMITTENT,56.82% missing
+B,Kitchen,Electric Kadhai,B_Electric Kadhai,False,39.61,26.21,0.106,INTERMITTENT,39.61% missing
+B,Main Feeder,Mains,B_Mains,False,39.6,0.0,0.974,INTERMITTENT,39.6% missing
+B,Refrigeration,Freezer,B_Freezer,False,1.48,0.0,0.944,HEALTHY,nominal
+C,HVAC,Cassette AC-3,C_Cassette AC - 3,False,0.03,0.0,0.995,HEALTHY,nominal
+C,HVAC,Dry Scrubber + Air Washer,C_Dry Scrubber + Air washer,False,56.82,0.0,0.712,INTERMITTENT,56.82% missing
+C,HVAC,ODU + TFA Panel,C_ODU (Outdoor Unit) + TFA Panel,False,39.61,0.55,0.998,INTERMITTENT,39.61% missing
+C,Kitchen,Bain Marie 2,C_Bain Marie-2,False,1.48,0.09,0.668,HEALTHY,nominal
+C,Kitchen,Combi Oven,C_Combi Oven,False,56.82,0.0,0.732,INTERMITTENT,56.82% missing
+C,Kitchen,Electric Kadhai,C_Electric Kadhai,False,39.61,49.99,0.0,REVERSED_CT,49.99% P<0
+C,Kitchen,Motor,C_Motor,False,1.48,10.54,0.518,HEALTHY,nominal
+C,Main Feeder,Mains,C_Mains,False,39.6,0.0,0.967,INTERMITTENT,39.6% missing
+C,Refrigeration,Ice Machine + Air Curtain,"C_Ice Machine, Air curtain",True,0.03,0.0,0.896,HEALTHY,nominal
+C,Refrigeration,"Refrigeration 1,2","C_Refrigeration 1,2",False,0.03,0.0,0.979,HEALTHY,nominal

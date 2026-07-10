@@ -1,0 +1,76 @@
+period,store,category,device,raw_channel,energy_kwh,coverage_pct
+2026-07-08,A,Kitchen,Bain Marie 1 + Grill 1,"A_Bain Marie - 1, Grill - 1",24.867122005555558,98.7
+2026-07-08,A,Kitchen,Combi Oven,A_Combi Oven,,0.0
+2026-07-08,A,HVAC,Dry Scrubber + Air Washer,A_Dry Scrubber + Air washer,,0.0
+2026-07-08,A,Kitchen,Electric Kadhai,A_Electric Kadhai,,0.0
+2026-07-08,A,Kitchen,"Fryer 1,2","A_Fryer - 1,2",4.689541788888889,98.7
+2026-07-08,A,Main Feeder,Mains,A_Mains,,0.0
+2026-07-08,A,Kitchen,MerryChef + Cassette AC-1,"A_MerryChef, Cassette AC-1",17.965466111111112,100.0
+2026-07-08,A,HVAC,ODU + TFA Panel,A_ODU (Outdoor Unit) + TFA Panel,,0.0
+2026-07-08,B,HVAC,Cassette AC-2,B_Cassette AC-2,1.4040261111111112,100.0
+2026-07-08,B,Kitchen,Combi Oven,B_Combi Oven,,0.0
+2026-07-08,B,HVAC,Dry Scrubber + Air Washer,B_Dry Scrubber + Air washer,,0.0
+2026-07-08,B,Kitchen,Electric Kadhai,B_Electric Kadhai,,0.0
+2026-07-08,B,Refrigeration,Freezer,B_Freezer,7.168475,98.7
+2026-07-08,B,Main Feeder,Mains,B_Mains,,0.0
+2026-07-08,B,HVAC,ODU + TFA Panel,B_ODU (Outdoor Unit) + TFA Panel,,0.0
+2026-07-08,C,Kitchen,Bain Marie 2,C_Bain Marie-2,11.009951888888889,98.7
+2026-07-08,C,HVAC,Cassette AC-3,C_Cassette AC - 3,1.4015661111111113,100.0
+2026-07-08,C,Kitchen,Combi Oven,C_Combi Oven,,0.0
+2026-07-08,C,HVAC,Dry Scrubber + Air Washer,C_Dry Scrubber + Air washer,,0.0
+2026-07-08,C,Kitchen,Electric Kadhai,C_Electric Kadhai,,0.0
+2026-07-08,C,Refrigeration,Ice Machine + Air Curtain,"C_Ice Machine, Air curtain",5.208518333333333,100.0
+2026-07-08,C,Main Feeder,Mains,C_Mains,,0.0
+2026-07-08,C,Kitchen,Motor,C_Motor,8.120009792216667,98.7
+2026-07-08,C,HVAC,ODU + TFA Panel,C_ODU (Outdoor Unit) + TFA Panel,,0.0
+2026-07-08,C,Refrigeration,"Refrigeration 1,2","C_Refrigeration 1,2",3.0345544444444443,100.0
+2026-07-09,A,Kitchen,Bain Marie 1 + Grill 1,"A_Bain Marie - 1, Grill - 1",0.005806001527777778,98.1
+2026-07-09,A,Kitchen,Combi Oven,A_Combi Oven,0.0009735272222222223,47.9
+2026-07-09,A,HVAC,Dry Scrubber + Air Washer,A_Dry Scrubber + Air washer,6.5979530888888895,50.9
+2026-07-09,A,Kitchen,Electric Kadhai,A_Electric Kadhai,3.132237581055556,93.8
+2026-07-09,A,Kitchen,"Fryer 1,2","A_Fryer - 1,2",4.361236372222223,98.1
+2026-07-09,A,Main Feeder,Mains,A_Mains,156.4670888888889,93.8
+2026-07-09,A,Kitchen,MerryChef + Cassette AC-1,"A_MerryChef, Cassette AC-1",15.494749277777778,99.4
+2026-07-09,A,HVAC,ODU + TFA Panel,A_ODU (Outdoor Unit) + TFA Panel,62.24971883505556,93.8
+2026-07-09,B,HVAC,Cassette AC-2,B_Cassette AC-2,0.9452660555555555,99.4
+2026-07-09,B,Kitchen,Combi Oven,B_Combi Oven,0.0008460622222222223,47.9
+2026-07-09,B,HVAC,Dry Scrubber + Air Washer,B_Dry Scrubber + Air washer,0.0008453183333333334,47.9
+2026-07-09,B,Kitchen,Electric Kadhai,B_Electric Kadhai,3.3464567265444445,93.8
+2026-07-09,B,Refrigeration,Freezer,B_Freezer,7.160213333333334,98.1
+2026-07-09,B,Main Feeder,Mains,B_Mains,116.81578333333334,93.8
+2026-07-09,B,HVAC,ODU + TFA Panel,B_ODU (Outdoor Unit) + TFA Panel,62.727645097350006,93.8
+2026-07-09,C,Kitchen,Bain Marie 2,C_Bain Marie-2,11.085872103722222,98.1
+2026-07-09,C,HVAC,Cassette AC-3,C_Cassette AC - 3,1.3617074500000002,99.4
+2026-07-09,C,Kitchen,Combi Oven,C_Combi Oven,0.0009287061111111112,47.9
+2026-07-09,C,HVAC,Dry Scrubber + Air Washer,C_Dry Scrubber + Air washer,0.0008769011111111111,47.9
+2026-07-09,C,Kitchen,Electric Kadhai,C_Electric Kadhai,3.1646322825000004,93.8
+2026-07-09,C,Refrigeration,Ice Machine + Air Curtain,"C_Ice Machine, Air curtain",6.872416277777778,99.4
+2026-07-09,C,Main Feeder,Mains,C_Mains,187.44674444444445,93.8
+2026-07-09,C,Kitchen,Motor,C_Motor,8.713899803333334,98.1
+2026-07-09,C,HVAC,ODU + TFA Panel,C_ODU (Outdoor Unit) + TFA Panel,62.07860380444445,93.8
+2026-07-09,C,Refrigeration,"Refrigeration 1,2","C_Refrigeration 1,2",3.5463611111111115,99.4
+2026-07-10,A,Kitchen,Bain Marie 1 + Grill 1,"A_Bain Marie - 1, Grill - 1",-0.00019928210000000007,98.1
+2026-07-10,A,Kitchen,Combi Oven,A_Combi Oven,0.001479188888888889,100.0
+2026-07-10,A,HVAC,Dry Scrubber + Air Washer,A_Dry Scrubber + Air washer,5.134213886083334,100.0
+2026-07-10,A,Kitchen,Electric Kadhai,A_Electric Kadhai,2.0756311167222226,100.0
+2026-07-10,A,Kitchen,"Fryer 1,2","A_Fryer - 1,2",2.4270755772222223,98.1
+2026-07-10,A,Main Feeder,Mains,A_Mains,103.0543611111111,100.0
+2026-07-10,A,Kitchen,MerryChef + Cassette AC-1,"A_MerryChef, Cassette AC-1",13.263355555555556,100.0
+2026-07-10,A,HVAC,ODU + TFA Panel,A_ODU (Outdoor Unit) + TFA Panel,41.74602474944445,100.0
+2026-07-10,B,HVAC,Cassette AC-2,B_Cassette AC-2,0.9039194444444445,100.0
+2026-07-10,B,Kitchen,Combi Oven,B_Combi Oven,0.0012640333333333333,100.0
+2026-07-10,B,HVAC,Dry Scrubber + Air Washer,B_Dry Scrubber + Air washer,0.0012321572222222224,100.0
+2026-07-10,B,Kitchen,Electric Kadhai,B_Electric Kadhai,2.2001202085333333,100.0
+2026-07-10,B,Refrigeration,Freezer,B_Freezer,5.149626111111112,98.1
+2026-07-10,B,Main Feeder,Mains,B_Mains,80.29311666666666,100.0
+2026-07-10,B,HVAC,ODU + TFA Panel,B_ODU (Outdoor Unit) + TFA Panel,41.96703123700556,100.0
+2026-07-10,C,Kitchen,Bain Marie 2,C_Bain Marie-2,5.381617,98.1
+2026-07-10,C,HVAC,Cassette AC-3,C_Cassette AC - 3,0.9444544444444445,100.0
+2026-07-10,C,Kitchen,Combi Oven,C_Combi Oven,0.001404495,100.0
+2026-07-10,C,HVAC,Dry Scrubber + Air Washer,C_Dry Scrubber + Air washer,0.0012975244444444446,100.0
+2026-07-10,C,Kitchen,Electric Kadhai,C_Electric Kadhai,2.0755277183333334,100.0
+2026-07-10,C,Refrigeration,Ice Machine + Air Curtain,"C_Ice Machine, Air curtain",4.510158277777777,100.0
+2026-07-10,C,Main Feeder,Mains,C_Mains,122.4131388888889,100.0
+2026-07-10,C,Kitchen,Motor,C_Motor,4.885145031872223,98.1
+2026-07-10,C,HVAC,ODU + TFA Panel,C_ODU (Outdoor Unit) + TFA Panel,41.485584692222226,100.0
+2026-07-10,C,Refrigeration,"Refrigeration 1,2","C_Refrigeration 1,2",3.039038888888889,100.0

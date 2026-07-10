@@ -1,0 +1,26 @@
+store,category,device,raw_channel,missing_pct,negative_pct,globally_flat,longest_flat_min,stat_outliers,phys_impossible,verdict
+A,HVAC,Dry Scrubber + Air Washer,A_Dry Scrubber + Air washer,55.69,24.79,False,1.0,1269,0,INTERMITTENT
+A,HVAC,ODU + TFA Panel,A_ODU (Outdoor Unit) + TFA Panel,39.6,21.91,False,1.0,1943,0,INTERMITTENT
+A,Kitchen,Bain Marie 1 + Grill 1,"A_Bain Marie - 1, Grill - 1",1.48,37.51,False,2.3,4137,0,HEALTHY
+A,Kitchen,Combi Oven,A_Combi Oven,56.82,0.0,False,7.7,0,0,INTERMITTENT
+A,Kitchen,Electric Kadhai,A_Electric Kadhai,39.61,45.19,False,1.0,873,0,REVERSED_CT
+A,Kitchen,"Fryer 1,2","A_Fryer - 1,2",1.48,76.74,False,2.0,2561,0,REVERSED_CT
+A,Kitchen,MerryChef + Cassette AC-1,"A_MerryChef, Cassette AC-1",0.03,0.0,False,24.0,0,0,FLATLINE
+A,Main Feeder,Mains,A_Mains,39.6,0.0,False,1.7,0,0,INTERMITTENT
+B,HVAC,Cassette AC-2,B_Cassette AC-2,0.03,0.0,False,2.0,1599,0,HEALTHY
+B,HVAC,Dry Scrubber + Air Washer,B_Dry Scrubber + Air washer,56.82,0.0,False,3.7,472,0,INTERMITTENT
+B,HVAC,ODU + TFA Panel,B_ODU (Outdoor Unit) + TFA Panel,39.6,20.78,False,1.3,1927,0,INTERMITTENT
+B,Kitchen,Combi Oven,B_Combi Oven,56.82,0.0,False,5.0,446,0,INTERMITTENT
+B,Kitchen,Electric Kadhai,B_Electric Kadhai,39.61,26.21,False,1.3,1203,0,INTERMITTENT
+B,Main Feeder,Mains,B_Mains,39.6,0.0,False,1.3,0,0,INTERMITTENT
+B,Refrigeration,Freezer,B_Freezer,1.48,0.0,False,4.0,5264,0,HEALTHY
+C,HVAC,Cassette AC-3,C_Cassette AC - 3,0.03,0.0,False,2.3,104,0,HEALTHY
+C,HVAC,Dry Scrubber + Air Washer,C_Dry Scrubber + Air washer,56.82,0.0,False,2.0,0,0,INTERMITTENT
+C,HVAC,ODU + TFA Panel,C_ODU (Outdoor Unit) + TFA Panel,39.61,0.55,False,2.0,2005,0,INTERMITTENT
+C,Kitchen,Bain Marie 2,C_Bain Marie-2,1.48,0.09,False,2.3,3905,0,HEALTHY
+C,Kitchen,Combi Oven,C_Combi Oven,56.82,0.0,False,6.0,0,0,INTERMITTENT
+C,Kitchen,Electric Kadhai,C_Electric Kadhai,39.61,49.99,False,1.7,1202,0,REVERSED_CT
+C,Kitchen,Motor,C_Motor,1.48,10.54,False,2.7,2103,0,HEALTHY
+C,Main Feeder,Mains,C_Mains,39.6,0.0,False,1.0,0,0,INTERMITTENT
+C,Refrigeration,Ice Machine + Air Curtain,"C_Ice Machine, Air curtain",0.03,0.0,False,8.3,4633,0,HEALTHY
+C,Refrigeration,"Refrigeration 1,2","C_Refrigeration 1,2",0.03,0.0,False,3.0,4488,0,HEALTHY

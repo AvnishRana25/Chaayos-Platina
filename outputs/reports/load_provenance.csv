@@ -1,0 +1,6 @@
+measurement,file,unit,rows,channels,t_start,t_end,native_interval_s,duplicate_timestamps,unsorted_rows,non_numeric_cells_coerced
+P,P.csv,W,11507,25,2026-07-08 00:02:40,2026-07-10 16:06:00,20.0,0,0,0
+S,S.csv,VA,11507,25,2026-07-08 00:02:40,2026-07-10 16:06:00,20.0,0,0,0
+Q,Q.csv,VAR,1921,25,2026-07-08 00:02:00,2026-07-10 16:06:00,120.0,0,0,0
+I,Current.csv,A,11507,25,2026-07-08 00:02:40,2026-07-10 16:06:00,20.0,0,0,0
+V,VRMS.csv,V,1921,25,2026-07-08 00:02:00,2026-07-10 16:06:00,120.0,0,0,0

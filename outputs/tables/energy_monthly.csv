@@ -1,0 +1,26 @@
+period,store,category,device,raw_channel,energy_kwh,coverage_pct
+2026-07-31,A,Kitchen,Bain Marie 1 + Grill 1,"A_Bain Marie - 1, Grill - 1",24.872728724983336,98.3
+2026-07-31,A,Kitchen,Combi Oven,A_Combi Oven,0.002452716111111111,43.1
+2026-07-31,A,HVAC,Dry Scrubber + Air Washer,A_Dry Scrubber + Air washer,11.732166974972221,44.2
+2026-07-31,A,Kitchen,Electric Kadhai,A_Electric Kadhai,5.207868697777778,60.3
+2026-07-31,A,Kitchen,"Fryer 1,2","A_Fryer - 1,2",11.477853738333334,98.3
+2026-07-31,A,Main Feeder,Mains,A_Mains,259.52145,60.3
+2026-07-31,A,Kitchen,MerryChef + Cassette AC-1,"A_MerryChef, Cassette AC-1",46.72357094444445,99.7
+2026-07-31,A,HVAC,ODU + TFA Panel,A_ODU (Outdoor Unit) + TFA Panel,103.9957435845,60.3
+2026-07-31,B,HVAC,Cassette AC-2,B_Cassette AC-2,3.2532116111111113,99.7
+2026-07-31,B,Kitchen,Combi Oven,B_Combi Oven,0.0021100955555555558,43.1
+2026-07-31,B,HVAC,Dry Scrubber + Air Washer,B_Dry Scrubber + Air washer,0.0020774755555555556,43.1
+2026-07-31,B,Kitchen,Electric Kadhai,B_Electric Kadhai,5.546576935077778,60.3
+2026-07-31,B,Refrigeration,Freezer,B_Freezer,19.478314444444443,98.3
+2026-07-31,B,Main Feeder,Mains,B_Mains,197.1089,60.3
+2026-07-31,B,HVAC,ODU + TFA Panel,B_ODU (Outdoor Unit) + TFA Panel,104.69467633435556,60.3
+2026-07-31,C,Kitchen,Bain Marie 2,C_Bain Marie-2,27.47744099261111,98.3
+2026-07-31,C,HVAC,Cassette AC-3,C_Cassette AC - 3,3.7077280055555555,99.7
+2026-07-31,C,Kitchen,Combi Oven,C_Combi Oven,0.0023332011111111112,43.1
+2026-07-31,C,HVAC,Dry Scrubber + Air Washer,C_Dry Scrubber + Air washer,0.0021744255555555558,43.1
+2026-07-31,C,Kitchen,Electric Kadhai,C_Electric Kadhai,5.240160000833334,60.3
+2026-07-31,C,Refrigeration,Ice Machine + Air Curtain,"C_Ice Machine, Air curtain",16.591092888888888,99.7
+2026-07-31,C,Main Feeder,Mains,C_Mains,309.85988333333336,60.3
+2026-07-31,C,Kitchen,Motor,C_Motor,21.71905462742222,98.3
+2026-07-31,C,HVAC,ODU + TFA Panel,C_ODU (Outdoor Unit) + TFA Panel,103.56418849666667,60.3
+2026-07-31,C,Refrigeration,"Refrigeration 1,2","C_Refrigeration 1,2",9.619954444444446,99.7
